@@ -39,8 +39,10 @@ Mình là sinh viên ngành Công nghệ Thông tin, thích lập trình, xây d
 
 ## 📊 GitHub stats · Thống kê GitHub
 
-![bvnho's GitHub stats](https://github-readme-stats.vercel.app/api?username=bvnho&show_icons=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bvnho&layout=compact)
+![bvnho's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bvnho&theme=github_dark)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bvnho&theme=github_dark)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=bvnho&theme=github-dark-blue)
 
 ---
 ⭐ Thanks for visiting! · Cảm ơn bạn đã ghé thăm!
